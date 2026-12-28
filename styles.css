@@ -1076,6 +1076,7 @@ button:focus-visible,
 .coach-screens {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  align-items: center;
   gap: 24px;
   max-width: 760px;
   margin: 0 auto;
@@ -1093,7 +1094,7 @@ button:focus-visible,
 }
 
 .coach-screen--overview img {
-  aspect-ratio: 737 / 740;
+  aspect-ratio: 780 / 900;
   object-fit: cover;
   object-position: top;
 }
