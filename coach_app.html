@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish Wrestling Academy Coach App | Oksana Pleshkan</title>
+    <meta name="description" content="UX case study for the Irish Wrestling Academy Coach App, a mobile web app for student registration, attendance and monthly payment tracking.">
+    <link rel="canonical" href="https://oksana-pl.github.io/Portfolio_UX_Oksana/coach_app.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Irish Wrestling Academy Coach App | Oksana Pleshkan">
+    <meta property="og:description" content="A mobile web app for student registration, attendance and monthly payment tracking at Irish Wrestling Academy.">
+    <meta property="og:url" content="https://oksana-pl.github.io/Portfolio_UX_Oksana/coach_app.html">
+    <meta property="og:image" content="https://oksana-pl.github.io/Portfolio_UX_Oksana/images/coach-app/attendance.jpg">
+    <meta property="og:image:alt" content="Irish Wrestling Academy Coach App attendance screen with daily and monthly views.">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html#hero">
+                <p class="header-brand">Oksana Pleshkan <br><span>UX/UI Designer</span></p>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html#hero" class="nav-link">About</a>
+                <a href="index.html#case-studies" class="active">Case Studies</a>
+                <a href="index.html#contact">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="case-page" tabindex="-1">
+        <section class="section case-hero coach-case-intro">
+            <div class="container case-hero__container">
+                <h1 class="section-title">Irish Wrestling Academy Coach App</h1>
+                <p class="case-section-subtitle">A mobile web app for managing wrestling classes</p>
+            </div>
+        </section>
+
+        <section class="section section--alt">
+            <div class="container case-split">
+                <div class="case-split__content">
+                    <h2 class="case-section-title">Project Overview</h2>
+                    <div class="case-text">
+                        <p>The Coach App brings student records, attendance and monthly payment status into one place for Irish Wrestling Academy. The coach can switch between the Kids and Adults (13+) groups while keeping the same set of tools.</p>
+                        <p>There are two entry points. The coach signs in to work with academy records, and adult students or parents use a separate registration form to submit their details.</p>
+                    </div>
+                </div>
+                <figure class="case-figure coach-screen coach-screen--overview">
+                    <img src="images/coach-app/sign-in.jpg" width="737" height="1280" class="case-image" alt="Coach sign-in screen with email and password fields, a sign-in button and a password reset option." loading="lazy" decoding="async">
+                    <figcaption>The coach signs in to access the academy dashboard.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container case-split case-split--reverse">
+                <div class="case-split__content">
+                    <h2 class="case-section-title">The Challenge</h2>
+                    <div class="case-text">
+                        <p>Taking attendance during a class and reviewing it later are two different tasks. At training, the coach needs to find the right group and mark who is present. Later, the coach needs to review a particular session or see a student’s attendance across a month.</p>
+                        <p>The interface also needs to make it clear which group and date are selected, especially when the coach moves between sessions or opens the app on a day without training.</p>
+                    </div>
+                </div>
+                <figure class="case-figure coach-screen coach-screen--overview">
+                    <img src="images/coach-app/students.jpg" width="737" height="1280" class="case-image" alt="Students tab with the Kids group selected and an empty student list." loading="lazy" decoding="async">
+                    <figcaption>The student roster is organised by training group.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section section--alt">
+            <div class="container case-split">
+                <div class="case-split__content">
+                    <h2 class="case-section-title">The Solution</h2>
+                    <div class="case-text">
+                        <p><strong>Daily attendance.</strong> The coach chooses a group, marks who is present and saves the register for that session. On a day without training, the app explains the schedule and provides a shortcut to the previous session.</p>
+                        <p><strong>Monthly attendance.</strong> The monthly view shows training dates and attendance totals for each student. Selecting a date opens that session’s daily register.</p>
+                        <p><strong>Payment status.</strong> The Payments tab shows who has paid for the selected month and lets the coach update the records for that group.</p>
+                    </div>
+                </div>
+                <figure class="case-figure coach-screen">
+                    <img src="images/coach-app/attendance.jpg" width="749" height="1280" class="case-image coach-attendance-preview" alt="Daily attendance view with previous and next session controls and the message No training today." loading="lazy" decoding="async">
+                    <figcaption>The daily view explains when training takes place and offers a way back to the last session.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="case-section-title case-section-title--center">Student Registration</h2>
+                <p class="case-section-subtitle">Adult students and parents can register from their phones. The form labels which contact details to provide for a student under 18 and explains how the academy uses registration details before asking for consent.</p>
+                <div class="coach-screens">
+                    <figure class="case-figure coach-screen">
+                        <img src="images/coach-app/registration.jpg" width="755" height="1280" class="case-image" alt="Registration form with fields for the student’s name, date of birth and weight, followed by parent contact details for students under 18." loading="lazy" decoding="async">
+                        <figcaption>Student details and contact fields.</figcaption>
+                    </figure>
+                    <figure class="case-figure coach-screen">
+                        <img src="images/coach-app/registration-consent.jpg" width="758" height="1280" class="case-image" alt="End of the registration form with a consent checkbox, an explanation of how the academy handles the details, and the Send button." loading="lazy" decoding="async">
+                        <figcaption>Consent and information about data use before submission.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <div class="case-project-links">
+            <div class="container case-actions case-actions--center button-group">
+                <a href="index.html#coach-app" class="btn btn--secondary">Back to case studies</a>
+            </div>
+        </div>
+    </main>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+        <img src="images/logo.png" width="98" height="169" alt="Oksana Pleshkan monogram: a pale lavender mark formed from curved, overlapping letter shapes." class="hero-logo">
+        <div class="footer-links">
+            <a href="https://oksana-pl.github.io/Portfolio_Oksana/" target="_blank" class="contacts__icon_wrapper" rel="noopener noreferrer" aria-describedby="new-tab-note">
+                <img src="images/porfolio.png" width="959" height="957" alt="" class="contacts__icon">
+                Other Projects <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.behance.net/oksanapleshkan" target="_blank" class="contacts__icon_wrapper" rel="noopener noreferrer" aria-describedby="new-tab-note">
+                <img src="images/behance.png" width="959" height="957" alt="" class="contacts__icon">
+                Behance <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/oksana-pleshkan-3b8a41268/" target="_blank" class="contacts__icon_wrapper" rel="noopener noreferrer" aria-describedby="new-tab-note">
+                <img src="images/linkedIn.png" width="959" height="957" alt="" class="contacts__icon">
+                LinkedIn <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+        </div>
+    </div>
+</footer>
+
+    <span id="new-tab-note" class="visually-hidden">Opens in a new tab</span>
+</body>
+
+</html>
