@@ -10,8 +10,8 @@
     <meta property="og:title" content="Irish Wrestling Academy Coach App | Oksana Pleshkan">
     <meta property="og:description" content="A mobile web app for student registration, attendance and monthly payment tracking at Irish Wrestling Academy.">
     <meta property="og:url" content="https://oksana-pl.github.io/Portfolio_UX_Oksana/coach_app.html">
-    <meta property="og:image" content="https://oksana-pl.github.io/Portfolio_UX_Oksana/images/coach-app/attendance.png">
-    <meta property="og:image:alt" content="Irish Wrestling Academy Coach App attendance screen with daily and monthly views.">
+    <meta property="og:image" content="https://oksana-pl.github.io/Portfolio_UX_Oksana/images/coach-app/cover.jpg">
+    <meta property="og:image:alt" content="A phone showing the Irish Wrestling Academy monthly attendance register against a green background.">
     <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +38,6 @@
         <section class="section case-hero coach-case-intro">
             <div class="container case-hero__container">
                 <h1 class="section-title">Irish Wrestling Academy Coach App</h1>
-                <p class="case-section-subtitle">A mobile web app for managing wrestling classes</p>
             </div>
         </section>
 
@@ -51,10 +50,7 @@
                         <p>There are two entry points. The coach signs in to work with academy records, and adult students or parents use a separate registration form to submit their details.</p>
                     </div>
                 </div>
-                <figure class="case-figure coach-screen coach-screen--overview">
-                    <img src="images/coach-app/sign-in.png" width="780" height="1688" class="case-image" alt="Coach sign-in screen with email and password fields, a sign-in button and a password reset option." loading="lazy" decoding="async">
-                    <figcaption>The coach signs in to access the academy dashboard.</figcaption>
-                </figure>
+                <img src="images/coach-app/overview.png" width="888" height="756" class="case-image coach-overview-image" alt="Ten Coach App screens showing daily and monthly attendance, payment tracking and the More menu." loading="lazy" decoding="async">
             </div>
         </section>
 
@@ -67,10 +63,10 @@
                         <p>The interface also needs to make it clear which group and date are selected, especially when the coach moves between sessions or opens the app on a day without training.</p>
                     </div>
                 </div>
-                <figure class="case-figure coach-screen">
-                    <img src="images/coach-app/students.png" width="780" height="1688" class="case-image" alt="Students tab with the Kids group selected and an empty student list." loading="lazy" decoding="async">
-                    <figcaption>The student roster is organised by training group.</figcaption>
-                </figure>
+                <div class="coach-screen-row">
+                    <img src="images/coach-app/students.png" width="780" height="1688" class="case-image" alt="Kids roster with four students and their payment statuses." loading="lazy" decoding="async">
+                    <img src="images/coach-app/attendance-day.png" width="780" height="1688" class="case-image" alt="Daily Kids register with four students, three marked present and an option to save attendance." loading="lazy" decoding="async">
+                </div>
             </div>
         </section>
 
@@ -84,10 +80,10 @@
                         <p><strong>Payment status.</strong> The Payments tab shows who has paid for the selected month and lets the coach update the records for that group.</p>
                     </div>
                 </div>
-                <figure class="case-figure coach-screen">
-                    <img src="images/coach-app/attendance.png" width="780" height="1688" class="case-image" alt="Daily attendance view with previous and next session controls and a message explaining that no training was scheduled for the selected date." loading="lazy" decoding="async">
-                    <figcaption>The daily view explains when training takes place and offers a way back to the last session.</figcaption>
-                </figure>
+                <div class="coach-screen-row">
+                    <img src="images/coach-app/attendance-month.png" width="390" height="844" class="case-image" alt="Monthly Kids attendance table with check marks for students across training dates." loading="lazy" decoding="async">
+                    <img src="images/coach-app/payments.png" width="780" height="1688" class="case-image" alt="Monthly Kids payments showing four students, with three marked paid and one not paid." loading="lazy" decoding="async">
+                </div>
             </div>
         </section>
 
@@ -95,21 +91,17 @@
             <div class="container">
                 <h2 class="case-section-title case-section-title--center">Student Registration</h2>
                 <p class="case-section-subtitle">Adult students and parents can register from their phones. The form labels which contact details to provide for a student under 18 and explains how the academy uses registration details before asking for consent.</p>
-                <div class="coach-screens">
-                    <figure class="case-figure coach-screen">
-                        <img src="images/coach-app/registration.png" width="780" height="1876" class="case-image" alt="Registration form with fields for the student’s name, date of birth and weight, followed by parent contact details for students under 18." loading="lazy" decoding="async">
-                        <figcaption>Student details and contact fields.</figcaption>
-                    </figure>
-                    <figure class="case-figure coach-screen">
-                        <img src="images/coach-app/registration-consent.png" width="780" height="510" class="case-image" alt="End of the registration form with a checked consent box, an explanation of how the academy handles the details, and the Send button." loading="lazy" decoding="async">
-                        <figcaption>Consent and information about data use before submission.</figcaption>
-                    </figure>
+                <div class="coach-screen-row coach-screen-row--registration">
+                    <img src="images/coach-app/registration.png" width="780" height="1876" class="case-image" alt="Blank student registration form with student details and parent contact fields." loading="lazy" decoding="async">
+                    <img src="images/coach-app/registration-consent.png" width="780" height="1876" class="case-image" alt="Example of a completed registration form with the consent box selected." loading="lazy" decoding="async">
+                    <img src="images/coach-app/registration-confirmation.png" width="780" height="1688" class="case-image" alt="Confirmation screen thanking the family and offering to register another student." loading="lazy" decoding="async">
                 </div>
             </div>
         </section>
 
         <div class="case-project-links">
             <div class="container case-actions case-actions--center button-group">
+                <a href="https://www.figma.com/design/demg5vlAzuKhBU7r2GZkW4/Coach-app?node-id=3-253&amp;t=vIBA86uKFCEoYnm0-1" class="btn" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" aria-label="View in Figma: Irish Wrestling Academy Coach App">View in Figma</a>
                 <a href="index.html#coach-app" class="btn btn--secondary">Back to case studies</a>
             </div>
         </div>

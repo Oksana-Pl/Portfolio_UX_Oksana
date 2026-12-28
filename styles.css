@@ -1057,50 +1057,45 @@ button:focus-visible,
 }
 
 /* Irish Wrestling Academy case study */
-.coach-attendance-preview {
-  aspect-ratio: 749 / 780;
-  height: auto;
-  object-fit: cover;
-  object-position: top;
-}
-
 .coach-case-intro .section-title {
   margin-bottom: 0;
-  text-align: center;
 }
 
-.coach-case-intro .case-section-subtitle {
-  margin-bottom: 0;
+.coach-overview-image {
+  max-width: 560px;
+  justify-self: center;
 }
 
-.coach-screens {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  align-items: center;
-  gap: 24px;
-  max-width: 760px;
-  margin: 0 auto;
+.coach-screen-row {
+  --screen-gap: clamp(12px, 2vw, 24px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--screen-gap);
 }
 
-.coach-screen {
-  max-width: 420px;
+.coach-screen-row img {
+  width: calc((100% - var(--screen-gap)) / 2);
+  max-width: 210px;
+  border-radius: 12px;
+}
+
+.coach-screen-row--registration {
+  flex-wrap: wrap;
+  max-width: 678px;
   margin-inline: auto;
 }
 
-.coach-screen img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.coach-screen--overview img {
-  aspect-ratio: 780 / 900;
-  object-fit: cover;
+.coach-screen-row--registration img {
+  width: calc((100% - 2 * var(--screen-gap)) / 3);
+  aspect-ratio: 780 / 1876;
+  object-fit: contain;
   object-position: top;
+  background: #080b0a;
 }
 
-.coach-screen figcaption {
-  margin-top: 12px;
-  color: var(--color-text-secondary);
-  line-height: 1.5;
+@media (max-width: 580px) {
+  .coach-screen-row--registration img {
+    width: calc((100% - var(--screen-gap)) / 2);
+  }
 }
